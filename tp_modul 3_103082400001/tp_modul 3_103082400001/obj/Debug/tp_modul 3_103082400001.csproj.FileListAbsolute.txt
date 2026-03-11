@@ -1,0 +1,10 @@
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\bin\Debug\tp_modul 3_103082400001.exe.config
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\bin\Debug\tp_modul 3_103082400001.exe
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\bin\Debug\tp_modul 3_103082400001.pdb
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\obj\Debug\tp_modul 3_103082400001.csproj.AssemblyReference.cache
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\obj\Debug\tp_modul_3_103082400001.Form1.resources
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\obj\Debug\tp_modul_3_103082400001.Properties.Resources.resources
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\obj\Debug\tp_modul 3_103082400001.csproj.GenerateResource.cache
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\obj\Debug\tp_modul 3_103082400001.csproj.CoreCompileInputs.cache
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\obj\Debug\tp_modul 3_103082400001.exe
+D:\KONSTRUKSI PERANGKAT LUNAK\tp_modul3\tp_modul 3_103082400001\tp_modul 3_103082400001\obj\Debug\tp_modul 3_103082400001.pdb
